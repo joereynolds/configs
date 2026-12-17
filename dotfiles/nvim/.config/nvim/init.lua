@@ -11,11 +11,9 @@ vim.diagnostic.config({ virtual_text = true})
 vim.keymap.set('n', '<c-p>', '<Plug>(PickerEdit)')
 vim.keymap.set('i', ';', '<esc>mzA;<esc>`z')
 vim.keymap.set('ia', ':d', '(' .. os.date("%Y-%m-%d") .. ')'  )
-vim.lsp.enable({'intelephense', 'pylsp'}) -- ~/.config/nvim/lsp
 vim.opt.expandtab = true
 vim.opt.ignorecase = true
 vim.opt.inccommand = 'split'
-vim.opt.path:append('/home/joe/Documents/work')
 vim.opt.shiftwidth = 4
 vim.opt.swapfile = false
 
