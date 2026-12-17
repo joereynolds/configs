@@ -21,6 +21,7 @@ rm -rf yay-git
 # Software
 # nix profile install github:joereynolds/jn
 
+# nix profile install nixpkgs#arandr
 # nix profile install nixpkgs#fd
 # nix profile install nixpkgs#flameshot
 # nix profile install nixpkgs#kdenlive
@@ -35,6 +36,7 @@ rm -rf yay-git
 # nix profile install nixpkgs#yabridge
 # nix profile install nixpkgs#yabridgectl
 # nix profile install nixpkgs#dbgate
+# nix profile install nixpkgs#dbeaver
 # nix profile install nixpkgs#docker
 yay -S dropbox
 yay -S google-chrome
